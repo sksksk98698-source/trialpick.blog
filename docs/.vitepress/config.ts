@@ -286,7 +286,7 @@ export default defineConfig({
           text: '机场排行榜',
           items: [
             { text: '榜单总览与场景分类', link: '/rankings/' },
-            { text: '2026年10月精选榜单 (实测版)', link: '/rankings/trial-cheap-2026-10' },
+            { text: '2026机场推荐精选榜单 (实测版)', link: '/rankings/trial-cheap-2026-10' },
             { text: '历史榜单与变动趋势存档', link: '/rankings/history' },
           ],
         },
@@ -295,7 +295,7 @@ export default defineConfig({
         {
           text: '深度评测索引',
           items: [
-            { text: '28大品牌评测总览', link: '/reviews/' },
+            { text: '2026机场测评总览 (28大品牌)', link: '/reviews/' },
             { text: '⭐ 光速云深度评测 (综合第1)', link: '/reviews/gsy' },
           ],
         },
@@ -349,7 +349,7 @@ export default defineConfig({
         {
           text: '免费试用专题',
           items: [
-            { text: '2026机场免费试用指南', link: '/trial/' },
+            { text: '2026免费试用机场推荐与清单', link: '/trial/' },
             { text: '试用时应该测什么核心指标', link: '/trial/how-to-test' },
             { text: '警惕免费陷阱与钓鱼套路', link: '/trial/traps' },
             { text: '命令行批量测速实操', link: '/trial/speedtest-cli-advanced-benchmarking' },
@@ -361,8 +361,8 @@ export default defineConfig({
           text: '便宜机场推荐',
           items: [
             { text: '便宜机场全景横评与成本拆解', link: '/cheap/' },
-            { text: '月付10元以内高性价比机场', link: '/cheap/under-10' },
-            { text: '五元低价机场生存指南', link: '/cheap/five-yuan-airport-survival-guide' },
+            { text: '月付10元以内便宜机场推荐', link: '/cheap/under-10' },
+            { text: '五元低价与亏本机场生存指南', link: '/cheap/five-yuan-airport-survival-guide' },
           ],
         },
       ],
