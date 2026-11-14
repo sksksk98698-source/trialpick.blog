@@ -1,7 +1,7 @@
 ---
 layout: doc
 title: 关于 TrialPick 评测实验室
-description: 了解 TrialPick (trialpick.blog) 独立网络加速评测实验室的创立背景、中立原则与测试使命，恪守数据真实性，让用户先试再买不花冤枉钱。
+description: "深入了解TrialPick独立网络加速评测实验室的创立背景、中立原则与测试使命。我们坚持自主采购测试套餐、拒绝商家有偿删帖操纵，依托真实机房物理测试链路输出客观测评数据，致力于在信息不对称的市场环境中为中文用户构筑透明真实的选购参考，恪守先试再买不花冤枉钱的核心价值观，树立行业公正标杆，促进行业规范。"
 keywords: 关于TrialPick,评测实验室,中立评测,先试再买,trialpick.blog
 dataStatus: editorial
 author: linxiaofeng

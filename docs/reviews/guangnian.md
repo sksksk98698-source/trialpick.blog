@@ -1,7 +1,7 @@
 ---
 layout: doc
 title: 光年梯流媒体深度评测：4K追剧与大流量IEPL专线表现实测
-description: 评测 光年梯 的大流量流媒体网络体验。入门月费约 18 元，提供 18元/月 110GB，实测 Netflix、Disney+ 与 YouTube 4K 解锁纯净度与峰值吞吐。
+description: "TrialPick评测实验室对光年梯的大流量流媒体网络体验展开专项深度实测。入门月费约18元提供110GB专线流量，全方位实测Netflix、Disney+与YouTube 4K画质解锁纯净度与峰值下行速率，系统分析其晚高峰丢包抑制能力与多端兼容性，为高清影音追剧爱好者提供客观详实的选型依据，尽享视听盛宴。"
 keywords: 光年梯, 光年梯流媒体, 光年梯测速, 4K机场, 大流量机场, 便宜机场, trialpick.blog
 dataStatus: vendor
 author: linxiaofeng

@@ -7,7 +7,7 @@ export default defineConfig({
   lang: 'zh-cn',
   title: 'TrialPick',
   titleTemplate: ':title - TrialPick (trialpick.blog)',
-  description: 'TrialPick (trialpick.blog) 2026年便宜机场免费试用推荐榜与深度评测指南。先试再买，不花冤枉钱。基于真实测速、IEPL专线稳定性、月付门槛多维度客观对比。',
+  description: 'TrialPick (trialpick.blog) 评测实验室权威发布2026年便宜机场免费试用推荐榜与选型指南。严选收录主流网络加速品牌，基于三网物理机房环境下的真实测速、晚高峰丢包率与IEPL企业专线稳定性客观对比，提供详实缺陷曝光与单月灵活试水建议，帮您科学决策避开跑路陷阱，先试再买不花冤枉钱。',
   cleanUrls: true,
   ignoreDeadLinks: true,
   sitemap: {
@@ -56,10 +56,10 @@ export default defineConfig({
     // 2. OpenGraph / Twitter 动态标签
     head.push(['meta', { property: 'og:url', content: pageUrl }])
     head.push(['meta', { property: 'og:title', content: pageData.title ? `${pageData.title} - TrialPick (trialpick.blog)` : 'TrialPick (trialpick.blog)' }])
-    head.push(['meta', { property: 'og:description', content: pageData.description || '2026年便宜机场免费试用推荐榜与深度评测指南。先试再买，不花冤枉钱。' }])
+    head.push(['meta', { property: 'og:description', content: pageData.description || 'TrialPick (trialpick.blog) 评测实验室权威发布2026年便宜机场免费试用推荐榜与选型指南。严选收录主流网络加速品牌，基于三网物理机房环境下的真实测速、晚高峰丢包率与IEPL企业专线稳定性客观对比，提供详实缺陷曝光与单月灵活试水建议，帮您科学决策避开跑路陷阱，先试再买不花冤枉钱。' }])
     head.push(['meta', { name: 'twitter:card', content: 'summary_large_image' }])
     head.push(['meta', { name: 'twitter:title', content: pageData.title ? `${pageData.title} - TrialPick (trialpick.blog)` : 'TrialPick (trialpick.blog)' }])
-    head.push(['meta', { name: 'twitter:description', content: pageData.description || '2026年便宜机场免费试用推荐榜与深度评测指南。' }])
+    head.push(['meta', { name: 'twitter:description', content: pageData.description || 'TrialPick (trialpick.blog) 评测实验室权威发布2026年便宜机场免费试用推荐榜与选型指南。严选收录主流网络加速品牌，基于三网物理机房环境下的真实测速、晚高峰丢包率与IEPL企业专线稳定性客观对比，提供详实缺陷曝光与单月灵活试水建议，帮您科学决策避开跑路陷阱，先试再买不花冤枉钱。' }])
 
     // 搜索引擎站长平台所有权验证（支持环境变量注入，不输出伪造验证码）
     if (process.env.GOOGLE_SITE_VERIFICATION) {

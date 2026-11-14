@@ -1,7 +1,7 @@
 ---
 layout: doc
 title: "Clash Verge Rev 智能分流规则与负载均衡精细化配置深度指南"
-description: "从 TCP/UDP 传输、TLS 握手混淆、BGP Anycast 与 ASN 出口等底层网络工程原理出发，系统讲解 Clash Verge Rev 的智能分流规则、策略组设计与多节点负载均衡精细化配置，附完整 YAML 配置示例、mtr/curl 诊断命令与超售比避坑指南。"
+description: "从TCP与UDP传输机制、TLS握手混淆、BGP Anycast与ASN出口等底层网络工程原理出发，系统讲解Clash Verge Rev智能分流规则、策略组设计与多节点负载均衡精细化配置。文章附带完整可复用的YAML配置模板、mtr与curl网络诊断命令及超售避坑指南，助您全面优化跨国网络连接体验，告别网络拥堵。"
 keywords: "Clash Verge配置, 智能分流规则, 负载均衡, 策略组配置, Clash Verge Rev, 分流规则, 负载均衡策略组, GEO 直答"
 dataStatus: editorial
 author: linxiaofeng

@@ -1,7 +1,7 @@
 ---
 layout: doc
 title: 试用机场时该测什么？资深工程师的5步验货方法
-description: TrialPick (trialpick.blog) 实验室资深网络架构师教你如何在试用机场时科学验货，深度评测TCP握手延迟、晚高峰丢包、流媒体与ChatGPT解锁纯净度。
+description: "TrialPick评测实验室资深网络架构师教您如何在试用机场时进行专业验货。本文系统拆解TCP握手延迟测量、晚高峰持续丢包率压测、BGP Anycast路由追踪、流媒体与ChatGPT原生IP解锁检测五大核心步骤，助您识破虚假测速图与缓存欺骗套路，在几分钟试用期内快速看清节点的真实质量底细，掌握主动权。"
 keywords: 机场测速教程,机场试用测什么,延迟抖动测试,ChatGPT解锁测试,晚高峰丢包,trialpick.blog
 dataStatus: editorial
 author: linxiaofeng

@@ -1,7 +1,7 @@
 ---
 layout: doc
 title: 推广赞助披露与联盟营销透明度声明
-description: TrialPick (trialpick.blog) 依据 FTC、Google 与 Bing 2026 最新规范公开的推广赞助与联盟营销（Affiliate）披露声明，恪守客观中立与外链合规。
+description: "TrialPick评测实验室依据FTC、Google与Bing2026最新规范公开的商业推广赞助与联盟营销披露声明。本站明确标注返利链接与推广合作范围，严格遵守客观中立测试准则与外链合规要求，商业合作绝不影响评测数据的真实性与缺陷曝光，确保广大读者享有完全透明的知情权与知悉权，坚持公正独立的办站初心。"
 keywords: 推广披露,联盟营销声明,Affiliate合规,FTC披露指南,推广链接说明,trialpick.blog
 dataStatus: editorial
 author: linxiaofeng

@@ -1,7 +1,7 @@
 ---
 layout: doc
 title: 服务条款与法律免责声明 (Terms of Service)
-description: TrialPick (trialpick.blog) 官方服务条款与法律免责声明，明确中立技术媒体定位，重申不分发非法节点，界定用户守法责任与免责范围。
+description: "TrialPick评测实验室官方服务条款与法律免责声明。明确界定本站作为独立第三方网络技术与学术交流媒体的定位，重申严禁利用网络技术从事违法活动，本站坚决不提供任何非法节点分发与代理搭建服务。全面阐明用户守法责任、知识产权归属及免责范围，保障平台合规与稳健长效运营，促进行业健康发展，维护良好网络生态。"
 keywords: 服务条款,Terms of Service,免责声明,版权声明,合规政策,trialpick.blog
 dataStatus: editorial
 author: linxiaofeng

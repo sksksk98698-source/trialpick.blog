@@ -1,7 +1,7 @@
 ---
 layout: doc
 title: 机场选购完全指南：从网络协议到线路类型全解析
-description: TrialPick (trialpick.blog) 实验室带来2026年机场选购完全指南，系统解析VLESS/Trojan协议、公网中转与IEPL专线差异、科学决策选型路径。
+description: "TrialPick评测实验室倾力打造2026年机场选购完全指南。系统科普Shadowsocks、VLESS、Trojan底层协议差异，全面解析普通公网中转与IEPL/IPLC内网专线的传输物理特性，拆解商家超售套路与晚高峰网络拥堵成因，为您梳理出一条清晰严谨的科学选型路径，避免盲目跟风踩雷，科学选型不花冤枉钱。"
 keywords: 怎么选机场,机场选购指南,IEPL与直连区别,VLESS协议,节点选择,trialpick.blog
 dataStatus: editorial
 author: linxiaofeng

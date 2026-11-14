@@ -1,7 +1,7 @@
 ---
 layout: doc
 title: TrialPick 评测方法论：测试环境、指标体系与打分规则
-description: TrialPick (trialpick.blog) 实验室公开严谨的评测方法论，涵盖三网物理测试机房、TCP握手/丢包率测试工具链与四维打分权重模型。
+description: "TrialPick评测实验室全面公开严谨的评测方法论体系。涵盖电信、联通与移动三网真实物理千兆机房环境、TCP三次握手时延压测工具链、晚高峰持续丢包监控以及涵盖稳定性、性价比、解锁度与风控等级的四维加权打分模型，确保每一份评测结论均有可追溯、可复现的技术实验数据作为支撑，具备高度公信力与权威客观性。"
 keywords: 评测方法论,机场测试方法,延迟丢包测试,E-E-A-T评分标准,数据真实性,trialpick.blog
 dataStatus: editorial
 author: linxiaofeng

@@ -1,7 +1,7 @@
 ---
 layout: doc
 title: TrialPick 隐私权政策 (Privacy Policy)
-description: 了解 TrialPick (trialpick.blog) 严格的隐私保护政策，站点采用纯静态技术架构，离线Pagefind搜索保护隐私，不收集任何非必要用户个人数据。
+description: "TrialPick评测实验室官方隐私权政策声明。本站采用纯静态VitePress页面架构与本地离线Pagefind搜索引擎，全站不部署追踪型Cookie，不强制要求注册登录，绝不收集或倒卖任何非必要用户个人数据。我们始终将读者的隐私与数据安全放在首位，提供安全、干净且透明的浏览阅读环境，让您放心阅读。"
 keywords: 隐私政策,Privacy Policy,用户隐私保护,静态站点隐私,trialpick.blog
 dataStatus: editorial
 author: chenyu

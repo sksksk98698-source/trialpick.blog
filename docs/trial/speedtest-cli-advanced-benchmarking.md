@@ -1,7 +1,7 @@
 ---
 layout: doc
 title: "命令行深度压测实操指南：如何用自动化脚本批量拨测节点真实下行与延迟"
-description: "面向技术用户的机场节点批量测速实战教程：基于 speedtest-cli、curl、mtr 与自研 Python 脚本，客观测量 TCP 握手延迟、丢包率、持续峰值吞吐，并拆解服务商虚标带宽与缓存欺骗套路。"
+description: "面向技术开发与高阶用户的机场节点批量压测实战指南。基于speedtest-cli、curl、mtr与自动化脚本，客观测量TCP三次握手延迟、真实丢包率与持续峰值吞吐，深度拆解服务商虚标带宽与本地缓存欺骗套路，提供完整的自动化测速脚本与结果分析模板，让节点性能数据透明可查，便于精准比对与科学分析评估。"
 keywords: "命令行测速, speedtest-cli, 机场节点批量测速, 真实带宽检测, TCP握手延迟, 丢包率测试, 峰值吞吐压测"
 dataStatus: editorial
 author: chenyu

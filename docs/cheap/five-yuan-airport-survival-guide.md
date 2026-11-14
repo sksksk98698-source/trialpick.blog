@@ -1,7 +1,7 @@
 ---
 layout: doc
 title: "月付五元低价机场生存指南：轻量科研与应急备用的最佳使用姿势"
-description: "面向预算有限的学生党与科研人员，系统拆解月付5元低价机场的底层网络机理、选购避坑、Clash Verge Rev / sing-box 实操配置与应急备用策略，避开晚高峰卡死与资金损失。"
+description: "面向预算有限的学生党与科研人员，系统拆解月付5元低价机场的底层网络机理、选购避坑原则、Clash Verge Rev与sing-box客户端实操分流配置以及多节点应急备用策略。通过详实的操作指南与网络调优建议，帮助您在极低成本预算下规避晚高峰拥堵卡死与商家跑路资金损失风险，轻松保障日常网络通畅稳定运行。"
 keywords: ["五元机场", "便宜机场使用技巧", "备用节点", "应急翻墙", "低价机场横评", "Clash Verge Rev 配置", "sing-box 配置"]
 dataStatus: editorial
 author: chenyu
