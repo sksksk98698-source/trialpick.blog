@@ -86,14 +86,14 @@ const props = withDefaults(defineProps<{
 }>(), {
   filterMode: 'all',
   showFilters: true,
-  limit: 28,
+  limit: 42,
   showRank: false,
 })
 
 const currentFilter = ref(props.filterMode)
 
 const filterOptions = [
-  { key: 'all', label: '全部 28 家机场' },
+  { key: 'all', label: '全部 42 家机场' },
   { key: 'top10', label: '综合推荐 Top 10' },
   { key: 'under10', label: '10元以内高性价比' },
   { key: 'trial', label: '支持试用/低成本尝鲜' },
