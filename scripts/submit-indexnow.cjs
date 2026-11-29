@@ -2,8 +2,8 @@ const fs = require('fs');
 const path = require('path');
 const https = require('https');
 
-const HOST = 'trialpick.blog';
-const KEY = 'a087de0c5e3140afbf7151530480cf1c';
+const HOST = 'trialpick.my';
+const KEY = '6628911e6237402db3e1265d7d62a8bd';
 const KEY_LOCATION = `https://${HOST}/${KEY}.txt`;
 
 // Read URLs from sitemap.xml

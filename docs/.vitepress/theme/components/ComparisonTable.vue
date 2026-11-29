@@ -59,9 +59,12 @@
                 <a :href="'/reviews/' + b.slug" class="table-btn-review" title="查看评测">
                   评测
                 </a>
-                <a :href="b.referralUrl" target="_blank" rel="nofollow sponsored noopener" class="table-btn-aff" title="直达注册(含推广链接)">
+                <a v-if="b.referralUrl" :href="b.referralUrl" target="_blank" rel="nofollow sponsored noopener" class="table-btn-aff" title="直达注册(含推广链接)">
                   直达官网
                 </a>
+                <span v-else class="table-btn-review" style="opacity: 0.65; cursor: default;" title="官网直达链接待核实">
+                  待核实
+                </span>
               </div>
             </td>
           </tr>

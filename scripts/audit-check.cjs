@@ -42,7 +42,7 @@ htmlFiles.forEach(file => {
     // Check alternative attribute order
     const match2 = content.match(/<link\s+href=["']([^"']+)["']\s+rel=["']canonical["']/i);
     if (match2) {
-      if (match2[1].startsWith('https://trialpick.blog')) {
+      if (match2[1].startsWith('https://trialpick.my')) {
         canonicalPass++;
       } else {
         canonicalFails.push({ file: rel, url: match2[1] });
@@ -51,7 +51,7 @@ htmlFiles.forEach(file => {
       canonicalFails.push({ file: rel, reason: 'missing' });
     }
   } else {
-    if (match[1].startsWith('https://trialpick.blog')) {
+    if (match[1].startsWith('https://trialpick.my')) {
       canonicalPass++;
     } else {
       canonicalFails.push({ file: rel, url: match[1] });

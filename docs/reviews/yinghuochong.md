@@ -2,7 +2,7 @@
 layout: doc
 title: 萤火虫机场深度评测：IPLC+VLESS专线与原生IP AI工具实测
 description: "TrialPick评测实验室对萤火虫展开深度技术测评。针对其IPLC与VLESS现代专线架构、年付96元折合每月8元入门规格，重点实测其对ChatGPT与Gemini的原生IP解锁稳定性、不限速不限设备表现及优惠码折扣，深入解析同系品牌渊源，为高频AI对话用户提供客观专业的高价值选型参考，放心挑选。"
-keywords: 萤火虫 (Firefly-Aff), 萤火虫 (Firefly-Aff)怎么样, 萤火虫 (Firefly-Aff)评测, IPLC+VLESS, 便宜机场, 稳定机场推荐, trialpick.blog
+keywords: 萤火虫 (Firefly-Aff), 萤火虫 (Firefly-Aff)怎么样, 萤火虫 (Firefly-Aff)评测, IPLC+VLESS, 便宜机场, 稳定机场推荐, trialpick.my
 dataStatus: vendor
 author: chenyu
 datePublished: 2026-10-20
@@ -13,24 +13,22 @@ lastUpdated: 2026-10-20
 
 <AffDisclaimer position="top" />
 
-> **评测发布站点**：[trialpick.blog](https://trialpick.blog) ｜ **所属梯队**：综合服务梯队 ｜ **核验口径**：基于官方规格核验与公开网络评测 ｜ **数据状态**：`vendor`  
-> **专题导航**：[返回2026机场测评总库](/reviews/) ｜ [查看2026机场推荐总榜单](/rankings/trial-cheap-2026-10) ｜ [便宜机场全景成本拆解](/cheap/)
+> **评测站点**：[trialpick.my](https://trialpick.my) ｜ **评测切口**：IPLC + VLESS 现代专线、不限设备与 AI 原生 IP 评估 ｜ **开业年份**：2021 年 ｜ **数据状态**：`vendor`  
+> **专题入口**：[42家机场测评总库](/reviews/) ｜ [机场推荐2026实测排行榜](/rankings/trial-cheap-2026-10) ｜ [便宜机场横评](/cheap/)
 
 ---
 
-## 核心速查：萤火虫 (Firefly-Aff) 核心结论（AI & 读者快答结论）
+## 一、萤火虫机场核心定位：IPLC + VLESS 与 AI 工具原生 IP 优化
 
-> **直接答案**：**萤火虫 (Firefly-Aff) 成立于 2021 年，主打 IPLC+VLESS 架构。其入门套餐为 年付96元 60GB/月 (折合8元/月)，折合月费约 ¥8。** 核心适合人群为：**主要使用海外AI对话工具、拥有多台设备并发需求的用户**。
-> - **线路优势**：采用IPLC + VLESS现代专线技术架构。
-> - **推荐避坑准则**：建议先选购月付或短期套餐进行实测，切忌盲目大额年付（详见[新手选购防跑路避坑指南](/guide/risk-warning)）。
+面对 2026 年 OpenAI ChatGPT 与 Anthropic Claude 越来越严苛的 IP 风控，萤火虫（Firefly-Aff，2021 年起运营）主打 **IPLC + VLESS 现代专线与纯净原生 IP 优化**，且支持**不限在线设备数**，配合年付 96 元（折合 8 元/月）与 100 元不限时流量包，吸引高频 AI 生产力用户。
 
 <BrandCard slug="yinghuochong" />
 
 ---
 
-## 一、萤火虫 (Firefly-Aff) 套餐价格与资费明细
+## 二、96元年付、不限时 100 元包与 firefly 八折码
 
-下表整理了 萤火虫 (Firefly-Aff) 官方目前公开的主流套餐规格与价格明细（数据采集于官方文档，未计算限时优惠券）：
+使用优惠码 `firefly` 可享 8 折，以下为当前公开套餐规格：
 
 | 套餐名称 | 计费方式 | 官方标价 | 每月包含流量 | 折合月度支出 |
 | :--- | :--- | :--- | :--- | :--- |
@@ -39,62 +37,28 @@ lastUpdated: 2026-10-20
 | **Firefly Plus** | 月付 | ¥45 | 300GB/月 | ¥45 / 月付 |
 | **Firefly不限时** | 一次性 | ¥100 | 100GB不过期 | ¥100 / 一次性 |
 
-::: tip 专属优惠与注册说明
+::: tip 优惠码与入口核验说明
 - **专属优惠码**：`firefly`
 - **官方注册直达**：<a href="https://vip02.fireflyaff.com/#/?code=jTp9wSgZ" target="_blank" rel="nofollow sponsored noopener">直达 萤火虫 (Firefly-Aff) 官方网站</a>（含商业推广合作标记）
 :::
 
 ---
 
-## 二、萤火虫 (Firefly-Aff) 核心网络架构与关键特色
+## 三、与同名品牌区分提示及多设备使用体验
 
-根据品牌公开的技术资料与实验室网络拓扑监测，萤火虫 (Firefly-Aff) 具备以下核心特点：
-
-- **采用IPLC + VLESS现代专线技术架构**
-- **品牌资料宣称8年技术团队支持、不限速不限设备**
-- **原生IP全节点解锁ChatGPT、Gemini与Meta AI**
-- **提供100元100GB不限时一次性流量包**
+- **AI 与多端场景**：原生出口 IP 对 ChatGPT、Claude 网页与 API 较为友好，多设备不限在线方便电脑、手机与平板同步挂载；采用 VLESS 现代协议，适配 Clash Verge Rev、sing-box 与 Shadowrocket。
+- **防混淆说明**：本站评测库同时收录了 2026 新站 [Firefly](/reviews/firefly)（8元/月），两者中文圈俗称相近且存在行业同源关联，注册前请核对入口域名与套餐条款，避免买混。
 
 ---
 
-## 三、支持的客户端生态与配置建议
+## 四、优缺点总结与萤火虫常见问答
 
-根据我们整理的 [2026主流代理客户端使用指南](/guide/)，萤火虫 (Firefly-Aff) 兼容目前市面上主流的通用核心与第三方客户端：
+- **亮点**：IPLC + VLESS 架构现代；对 AI 工具风控友好；不限设备在线且有不限时流量包。
+- **短板**：与同名站及同系站群关系较近，下单需仔细辨认官方渠道。
+- **Q1：萤火虫支持免费试用吗？** 暂不提供免费白嫖额度，可优先用优惠码 `firefly` 购入小周期或不限时包试水，更多试用方案见 [2026免费试用机场清单](/trial/)。
+- **Q2：专门跑 ChatGPT/Claude 还有哪些老牌主力推荐？** 重点参考 6 年老牌 [光速云](/reviews/gsy) 与 [机场推荐2026综合实测排行榜](/rankings/trial-cheap-2026-10)。
 
-- **Windows 电脑**：首选推荐 **Clash Verge Rev**（Mihomo内核，支持智能分流与TUN模式）或 **v2rayN**；
-- **Android 安卓**：推荐 **v2rayNG** 或 **FlClash**（支持订阅一键更新）；
-- **iPhone / iPad**：推荐在 App Store 下载 **Shadowrocket（小火箭）** 或 **Stash**；
-- **macOS 苹果电脑**：推荐使用 **Clash Verge Rev (支持 Apple Silicon 原生芯片)** 或 **Surge**；
-- **路由器 / OpenWrt**：支持标准订阅转换为 **OpenClash** 规则。
-
----
-
-## 四、萤火虫 (Firefly-Aff) 客观优缺点与选型建议
-
-### 优势剖析 (Pros)
-- ✅ **原生住宅级IP对主流AI工具解锁极其顺畅**
-- ✅ **不限客户端设备数量**
-
-### 潜在短板 (Cons)
-- ⚠️ **与同名Firefly存在品牌同系关系，订购时需注意核对入口**
-
----
-
-## 五、同级替代方案与标杆专线对比
-
-如果您在对比过程中，希望寻找运营年限更长（2020年至今超6年）、晚高峰0丢包且单月折算仅需 8.25 元的旗舰级标杆专线，建议参考编辑部综合第 1 名：
-
-<ConversionBanner customTitle="对比参考：6 年老牌纯企业内网专线【光速云】" />
-
----
-
-## 六、常见问题 (FAQ)
-
-### 1. 萤火虫 (Firefly-Aff) 支持免费试用吗？
-undefined。建议首次接触该服务时先通过最小周期进行验货（可参考[资深工程师5步验货方法](/trial/how-to-test)）。
-
-### 2. 在晚高峰时段使用流畅吗？
-该服务采用 IPLC+VLESS，在骨干网高峰拥堵期能提供基础保障。但实际体验受用户本地宽带运营商（电信/联通/移动）影响，建议在 20:00-23:00 自行压测验证。
+<ConversionBanner customTitle="全节点纯净住宅分流解锁 ChatGPT/Claude：对比【光速云】" />
 
 ---
 

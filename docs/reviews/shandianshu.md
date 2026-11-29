@@ -2,7 +2,7 @@
 layout: doc
 title: 闪电鼠深度实测：5.6元开源代码拉取与轻度学术科研场景专项评测
 description: "TrialPick评测实验室针对闪电鼠展开专项网络实测。针对月费仅约5.6元的极致平价梯队，重点检验其在GitHub仓库克隆、ArXiv学术论文检索、Docker镜像拉取及日常网页浏览场景下的真实链路表现，深度评估其性价比与高峰期带宽抗压表现，为预算有限的学生与开发者提供中肯参考，助您低成本稳定上网。"
-keywords: 闪电鼠, 闪电鼠怎么样, 闪电鼠评测, 5元机场, 开发者备用梯, GitHub加速, trialpick.blog
+keywords: 闪电鼠, 闪电鼠怎么样, 闪电鼠评测, 5元机场, 开发者备用梯, GitHub加速, trialpick.my
 dataStatus: vendor
 author: chenyu
 datePublished: 2026-09-26
@@ -13,7 +13,7 @@ lastUpdated: 2026-10-02
 
 <AffDisclaimer position="top" />
 
-> **评测发布站点**：[trialpick.blog](https://trialpick.blog) ｜ **所属梯队**：极致平价/小额试水区  
+> **评测发布站点**：[trialpick.my](https://trialpick.my) ｜ **所属梯队**：极致平价/小额试水区  
 > **数据采集口径**：基于品牌公开规格与开发者日常场景压测 ｜ **最后核实日期**：2026-10-02
 
 ---
@@ -79,6 +79,14 @@ TrialPick 实验室通过模拟工程师日常工作流，在 Linux 终端与开
 如果您除了代码拉取之外，还需要**全天候高频调用 ChatGPT/Claude 等大模型 API、观看 4K 教学视频且绝不允许晚高峰出现任何卡顿**，建议横向对比本站综合推荐第一名的成熟品牌：
 
 <ConversionBanner customTitle="追求全天候企业级专线？横向对比 6 年老牌【光速云】" />
+
+---
+
+## 相关低价专题与横向对比
+
+- 5 元档轻量科研配置方案：[月付5元与亏本机场防坑生存指南](/cheap/five-yuan-airport-survival-guide)
+- 10 元内全档位精算：[10元以内低价专线推荐](/cheap/under-10) ｜ [大佬云评测](/reviews/dalaoyun) ｜ [光速云年付专线评测](/reviews/gsy)
+- 全站评测索引：[42大品牌机场测评总库](/reviews/) ｜ [2026免费试用验货指南](/trial/) ｜ [Clash Verge Rev 智能分流教程](/guide/clash-verge-rules-optimization)
 
 ---
 

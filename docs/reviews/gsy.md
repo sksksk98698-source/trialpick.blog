@@ -2,7 +2,7 @@
 layout: doc
 title: 光速云深度评测：2020年老牌企业内网专线表现究竟如何？
 description: "TrialPick评测实验室对2020年老牌光速云展开深度技术实测。本文涵盖电信、联通与移动三网物理环境下的晚高峰丢包率压测、IEPL企业内网专线抗抖动表现、全节点解锁ChatGPT与4K流媒体实测，并客观解析年付99元折合每月8.25元入门套餐的优劣势与选型建议，为您提供完整客观的数据参考，方便理性选购。"
-keywords: 光速云评测,光速云怎么样,光速云优惠码,光速云官网,IEPL企业专线,trialpick.blog
+keywords: 光速云评测,光速云怎么样,光速云优惠码,光速云官网,IEPL企业专线,trialpick.my
 dataStatus: vendor
 author: linxiaofeng
 datePublished: 2026-08-15
@@ -13,7 +13,7 @@ lastUpdated: 2026-10-01
 
 <AffDisclaimer position="top" />
 
-> **评测站点**：[trialpick.blog](https://trialpick.blog) ｜ **最后核实日期**：2026年10月1日 ｜ **评测批次**：2026-Q4-Release  
+> **评测站点**：[trialpick.my](https://trialpick.my) ｜ **最后核实日期**：2026年10月1日 ｜ **评测批次**：2026-Q4-Release  
 > **数据采集状态**：`vendor`（官方规格核验）+ `measured`（三网真实物理压测）  
 > **测试环境基准**：上海电信千兆宽带、北京联通千兆宽带、广州移动500M 物理线路直连测试
 

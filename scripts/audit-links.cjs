@@ -44,9 +44,9 @@ htmlFiles.forEach(file => {
       emptyHrefs.push({ file: rel, link: match[0] });
     } else if (href === '#') {
       hashHrefs.push({ file: rel, link: match[0] });
-    } else if (href.startsWith('/') || href.startsWith('https://trialpick.blog/')) {
+    } else if (href.startsWith('/') || href.startsWith('https://trialpick.my/')) {
       // Internal link
-      let cleanPath = href.replace('https://trialpick.blog', '');
+      let cleanPath = href.replace('https://trialpick.my', '');
       cleanPath = cleanPath.split('#')[0].split('?')[0]; // Remove hash and query
       
       let targetHtml = '';

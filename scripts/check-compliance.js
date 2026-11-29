@@ -1,5 +1,5 @@
 /**
- * TrialPick (trialpick.blog) 自动化全站合规扫描质检脚本
+ * TrialPick (trialpick.my) 自动化全站合规扫描质检脚本
  * 适用标准：Google & Bing 2026 联盟营销合规与 YMYL 规范
  */
 
@@ -57,7 +57,7 @@ function getAllFiles(dirPath, ext = '.html', arrayOfFiles = []) {
 }
 
 console.log('====================================================')
-console.log('  TrialPick (trialpick.blog) 全站合规自动化扫描开始  ')
+console.log('  TrialPick (trialpick.my) 全站合规自动化扫描开始  ')
 console.log('====================================================\n')
 
 const htmlFiles = getAllFiles(DIST_DIR, '.html')

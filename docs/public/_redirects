@@ -1,0 +1,13 @@
+# 域名 301 永久重定向（旧域名 trialpick.blog 与 www 统一跳转至新主域 trialpick.my）
+https://trialpick.blog/* https://trialpick.my/:splat 301
+http://trialpick.blog/* https://trialpick.my/:splat 301
+https://www.trialpick.blog/* https://trialpick.my/:splat 301
+http://www.trialpick.blog/* https://trialpick.my/:splat 301
+https://www.trialpick.my/* https://trialpick.my/:splat 301
+http://www.trialpick.my/* https://trialpick.my/:splat 301
+
+# 历史目录 301 规范化重定向
+/brands /reviews/ 301
+/brands/* /reviews/:splat 301
+/vpn /rankings/ 301
+/vpn/* /rankings/:splat 301

@@ -2,7 +2,7 @@
 layout: doc
 title: TrialPick 评测方法论：测试环境、指标体系与打分规则
 description: "TrialPick评测实验室全面公开严谨的评测方法论体系。涵盖电信、联通与移动三网真实物理千兆机房环境、TCP三次握手时延压测工具链、晚高峰持续丢包监控以及涵盖稳定性、性价比、解锁度与风控等级的四维加权打分模型，确保每一份评测结论均有可追溯、可复现的技术实验数据作为支撑，具备高度公信力与权威客观性。"
-keywords: 评测方法论,机场测试方法,延迟丢包测试,E-E-A-T评分标准,数据真实性,trialpick.blog
+keywords: 评测方法论,机场测试方法,延迟丢包测试,E-E-A-T评分标准,数据真实性,trialpick.my
 dataStatus: editorial
 author: linxiaofeng
 lastUpdated: 2026-10-01
@@ -12,13 +12,13 @@ lastUpdated: 2026-10-01
 
 <AffDisclaimer position="top" />
 
-> **评测站点**：[trialpick.blog](https://trialpick.blog) ｜ **所属专栏**：E-E-A-T 方法论公开 ｜ **作者**：林晓峰（首席测试工程师）
+> **评测站点**：[trialpick.my](https://trialpick.my) ｜ **所属专栏**：E-E-A-T 方法论公开 ｜ **作者**：林晓峰（首席测试工程师）
 
 ---
 
 ## 导读：透明可复现的技术方法论
 
-作为恪守 Google & Bing 2026 年最新 E-E-A-T 准则的技术评测媒体，**TrialPick**（[trialpick.blog](https://trialpick.blog)）坚信：**唯有评测环境透明、测试指标标准化、打分模型可复现，评测数据才具备真正的参考价值**。
+作为恪守 Google & Bing 2026 年最新 E-E-A-T 准则的技术评测媒体，**TrialPick**（[trialpick.my](https://trialpick.my)）坚信：**唯有评测环境透明、测试指标标准化、打分模型可复现，评测数据才具备真正的参考价值**。
 
 本文档完整公开 TrialPick 评测实验室的物理硬件环境、抓包分析工具链与打分权重细则。
 
@@ -107,8 +107,16 @@ pie title TrialPick 实验室综合评分权重分布
 
 ---
 
+## 五、实测榜单与实验室延伸阅读
+
+- [机场推荐2026：42家便宜机场与免费试用实测排行榜](/rankings/trial-cheap-2026-10)
+- [42家机场测评大全（含交互筛选与独立测评库）](/reviews/)
+- [2026便宜机场推荐与底层带宽成本拆解](/cheap/) ｜ [2026免费试用机场推荐清单](/trial/)
+- [试用机场5步验货方法](/trial/how-to-test) ｜ [命令行自动化批量压测实操指南](/trial/speedtest-cli-advanced-benchmarking)
+- [关于 TrialPick 评测实验室](/about/) ｜ [作者团队与资质背景](/about/authors) ｜ [商业推广赞助披露](/about/disclosure)
+
 <ConversionBanner customTitle="严格依据专业方法论评选的总榜冠军【光速云】" />
 
-<AuthorCard authorId="linxiaofeng" lastUpdated="2026-10-01" />
+<AuthorCard authorId="linxiaofeng" lastUpdated="2026-11-29" />
 
 <AffDisclaimer position="bottom" />

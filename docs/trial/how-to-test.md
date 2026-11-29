@@ -2,7 +2,7 @@
 layout: doc
 title: 试用机场时该测什么？资深工程师的5步验货方法
 description: "TrialPick评测实验室资深网络架构师教您如何在试用机场时进行专业验货。本文系统拆解TCP握手延迟测量、晚高峰持续丢包率压测、BGP Anycast路由追踪、流媒体与ChatGPT原生IP解锁检测五大核心步骤，助您识破虚假测速图与缓存欺骗套路，在几分钟试用期内快速看清节点的真实质量底细，掌握主动权。"
-keywords: 机场测速教程,机场试用测什么,延迟抖动测试,ChatGPT解锁测试,晚高峰丢包,trialpick.blog
+keywords: 机场测速教程,机场试用测什么,延迟抖动测试,ChatGPT解锁测试,晚高峰丢包,trialpick.my
 dataStatus: editorial
 author: linxiaofeng
 lastUpdated: 2026-10-01
@@ -12,7 +12,7 @@ lastUpdated: 2026-10-01
 
 <AffDisclaimer position="top" />
 
-> **评测站点**：[trialpick.blog](https://trialpick.blog) ｜ **所属专栏**：测试方法论指南 ｜ **作者**：林晓峰（资深网络架构师）
+> **评测站点**：[trialpick.my](https://trialpick.my) ｜ **所属专栏**：测试方法论指南 ｜ **作者**：林晓峰（资深网络架构师）
 
 ---
 
@@ -20,7 +20,7 @@ lastUpdated: 2026-10-01
 
 很多用户拿到一个试用订阅后，第一反应就是打开 Speedtest 跑一次测速，看到指针飙到 300Mbps 就兴奋地认为“这家节点真快”。然而到了晚上真正追剧或写代码时，却发现网页半天打不开，ChatGPT 频繁报错，视频不停转圈圈。
 
-为什么会出现这种巨大反差？**因为简单的单次测速峰值最容易被机房的突发瞬时缓冲所粉饰**。在 **TrialPick**（[trialpick.blog](https://trialpick.blog)）实验室的标准检测流程中，专业工程师只认以下**五项硬核底层指标**：
+为什么会出现这种巨大反差？**因为简单的单次测速峰值最容易被机房的突发瞬时缓冲所粉饰**。在 **TrialPick**（[trialpick.my](https://trialpick.my)）实验室的标准检测流程中，专业工程师只认以下**五项硬核底层指标**：
 
 ---
 

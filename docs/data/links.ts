@@ -1,5 +1,5 @@
 /**
- * TrialPick (trialpick.blog) 全站推广外链与合规属性统一定义
+ * TrialPick (trialpick.my) 全站推广外链与合规属性统一定义
  * 严格对齐 Google & Bing 2026 联盟营销规范：所有推广外链强制声明 rel="nofollow sponsored noopener"
  */
 

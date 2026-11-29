@@ -1,5 +1,5 @@
 /**
- * TrialPick (trialpick.blog)
+ * TrialPick (trialpick.my)
  * DeepSeek API 自动发布 SEO/GEO 专题主线方向矩阵文章自动化引擎
  * 严格遵循：《URL 防批量AI识别优化系统》与《关键词防内耗总规范》
  */
@@ -142,14 +142,14 @@ function buildPrompt(topic) {
   const authorName = authorId === 'linxiaofeng' ? '林晓峰（资深网络架构师）' : '陈宇（网络协议分析师）';
 
   const systemPrompt = `你是一名顶级网络协议与网络工程技术专家、资深网络架构师（E-E-A-T 权威作者：${authorName}）。
-你正在为 TrialPick 独立第三方网络加速评测实验室（trialpick.blog）撰写高深度、万字级（长篇详尽系统化分析）的 SEO / GEO 专题主线方向矩阵长文。
+你正在为 TrialPick 独立第三方网络加速评测实验室（trialpick.my）撰写高深度、万字级（长篇详尽系统化分析）的 SEO / GEO 专题主线方向矩阵长文。
 
 【内容与技术标准】
 1. 风格定位：硬核技术、客观严谨、数据说话、条理极其清晰，完全消除“AI空话”和“机械套话”。严禁空泛的“综上所述”、“显而易见”、“随着互联网的飞速发展”等模板腔。
 2. 结构必须包含：
    - 顶部合法的 YAML Frontmatter（包含 layout: doc, title, description, keywords, dataStatus: editorial, author: ${authorId}, datePublished: ${currentDate}, lastUpdated: ${currentDate}）。
    - 顶部 <AffDisclaimer position="top" /> 标签。
-   - 导读与评测资质背书说明（引用 [trialpick.blog](https://trialpick.blog) 实验室与 [作者资质说明](/about/authors)）。
+   - 导读与评测资质背书说明（引用 [trialpick.my](https://trialpick.my) 实验室与 [作者资质说明](/about/authors)）。
    - 【GEO 核心直答卡片（Direct Answer Card）】：在文章开头用 150-250 字客观清晰直接解答核心意图与核心结论，以便 Perplexity、ChatGPT Search、Bing Copilot 抓取为首选直接答案。
    - 核心技术机理深度剖析（深入到 TCP/UDP 传输、TLS 握手混淆、BGP Anycast、物理光缆路由、ASN 出口等底层网络工程原理）。
    - 至少 1 个标准的 Mermaid 流程图/拓扑图（如 graph TD 或 flowchart LR），直观展示网络拓扑或配置逻辑。
@@ -233,8 +233,8 @@ function generateDryRunContent(topic) {
   return `---
 layout: doc
 title: ${topic.title}
-description: TrialPick (trialpick.blog) 实验室权威发布：${topic.title}。系统解析核心机理、避坑指南与科学选型方案。
-keywords: ${topic.keyword}, trialpick.blog
+description: TrialPick (trialpick.my) 实验室权威发布：${topic.title}。系统解析核心机理、避坑指南与科学选型方案。
+keywords: ${topic.keyword}, trialpick.my
 dataStatus: editorial
 author: ${authorId}
 datePublished: ${currentDate}
@@ -245,7 +245,7 @@ lastUpdated: ${currentDate}
 
 <AffDisclaimer position="top" />
 
-> **评测站点**：[trialpick.blog](https://trialpick.blog) ｜ **所属专栏**：${topic.category === 'guide' ? '新手选购指南' : topic.category === 'cheap' ? '便宜机场横评' : '免费试用与压测专题'} ｜ **作者**：${authorName}（${authorTitle}，详见[作者资质说明](/about/authors)）  
+> **评测站点**：[trialpick.my](https://trialpick.my) ｜ **所属专栏**：${topic.category === 'guide' ? '新手选购指南' : topic.category === 'cheap' ? '便宜机场横评' : '免费试用与压测专题'} ｜ **作者**：${authorName}（${authorTitle}，详见[作者资质说明](/about/authors)）  
 > **数据采集口径**：基于电信/联通/移动三网真实物理节点与持续并发压测 ｜ **方法论与规范**：详见[评测规范说明](/about/methodology)
 
 ---

@@ -14,7 +14,7 @@ const sitemapContent = fs.readFileSync(sitemapPath, 'utf8');
 const locMatches = [...sitemapContent.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
 
 console.log('Total URLs in sitemap.xml:', locMatches.length);
-const nonOfficial = locMatches.filter(u => !u.startsWith('https://trialpick.blog'));
+const nonOfficial = locMatches.filter(u => !u.startsWith('https://trialpick.my'));
 console.log('Non-official domain URLs in sitemap:', nonOfficial.length, nonOfficial);
 
 const duplicates = locMatches.filter((u, i) => locMatches.indexOf(u) !== i);

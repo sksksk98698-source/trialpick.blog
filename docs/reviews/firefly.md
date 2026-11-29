@@ -2,7 +2,7 @@
 layout: doc
 title: Firefly深度解析：2026年优质专线在AI与日常办公中的表现评测
 description: "TrialPick评测实验室对Firefly展开深度网络性能评测。基于其8元每月60GB的IPLC专线规格，实地测试其在国际出口受阻期间的抗封锁能力、游戏低延迟握手表现与4K流媒体解锁纯净度，客观拆解其月付灵活性与晚高峰带宽表现，为追求低延迟稳定连接的用户提供详实的数据测评与参考建议，保障流畅体验。"
-keywords: Firefly, Firefly怎么样, Firefly评测, IEPL专线机场, 便宜机场, 稳定机场推荐, trialpick.blog
+keywords: Firefly, Firefly怎么样, Firefly评测, IEPL专线机场, 便宜机场, 稳定机场推荐, trialpick.my
 dataStatus: vendor
 author: linxiaofeng
 datePublished: 2026-09-12
@@ -13,7 +13,7 @@ lastUpdated: 2026-09-24
 
 <AffDisclaimer position="top" />
 
-> **评测发布站点**：[trialpick.blog](https://trialpick.blog) ｜ **所属梯队**：高性价比轻量专线  
+> **评测发布站点**：[trialpick.my](https://trialpick.my) ｜ **所属梯队**：高性价比轻量专线  
 > **数据采集口径**：基于品牌公开规格与多地实验室物理拨测 ｜ **最后核实日期**：2026-09-24
 
 ---
@@ -77,6 +77,14 @@ lastUpdated: 2026-09-24
 若您希望进一步比对业内运营年限更长（2020 年上线）、采用纯内网专线且单月折算成本低至 8 元档的标杆方案，可参考：
 
 <ConversionBanner customTitle="对比参考：6 年老牌纯内网专线【光速云】" />
+
+---
+
+## IPLC 尝鲜与月付选型延伸
+
+- 同价位月付对比：[月付10元以内便宜专线推荐](/cheap/under-10) ｜ [飞猫云IEPL评测](/reviews/feimao) ｜ [星岛梦老牌内网评测](/reviews/xingdaomeng)
+- 次新站风控参考：[月付与年付避险博弈模型](/guide/monthly-vs-yearly) ｜ [2026免费试用机场清单](/trial/)
+- 全量榜单入口：[机场推荐2026实测排行榜](/rankings/trial-cheap-2026-10) ｜ [42家机场测评大全](/reviews/)
 
 ---
 

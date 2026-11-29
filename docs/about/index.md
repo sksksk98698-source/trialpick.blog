@@ -2,7 +2,7 @@
 layout: doc
 title: 关于 TrialPick 评测实验室
 description: "深入了解TrialPick独立网络加速评测实验室的创立背景、中立原则与测试使命。我们坚持自主采购测试套餐、拒绝商家有偿删帖操纵，依托真实机房物理测试链路输出客观测评数据，致力于在信息不对称的市场环境中为中文用户构筑透明真实的选购参考，恪守先试再买不花冤枉钱的核心价值观，树立行业公正标杆，促进行业规范。"
-keywords: 关于TrialPick,评测实验室,中立评测,先试再买,trialpick.blog
+keywords: 关于TrialPick,评测实验室,中立评测,先试再买,trialpick.my
 dataStatus: editorial
 author: linxiaofeng
 datePublished: 2026-08-20
@@ -13,13 +13,13 @@ lastUpdated: 2026-10-01
 
 <AffDisclaimer position="top" />
 
-> **站点域名**：[trialpick.blog](https://trialpick.blog) ｜ **使命理念**：先试再买，不花冤枉钱 ｜ **更新维护**：TrialPick 实验室团队
+> **站点域名**：[trialpick.my](https://trialpick.my) ｜ **使命理念**：先试再买，不花冤枉钱 ｜ **更新维护**：TrialPick 实验室团队
 
 ---
 
 ## 一、我们的创立初衷与使命
 
-欢迎访问 **TrialPick**（[trialpick.blog](https://trialpick.blog)）。我们是一家专注于跨境网络加速、企业级专线与代理服务评测的独立第三方技术实验室。
+欢迎访问 **TrialPick**（[trialpick.my](https://trialpick.my)）。我们是一家专注于跨境网络加速、企业级专线与代理服务评测的独立第三方技术实验室。
 
 在过去的几年中，中文代理网络生态经历了大浪淘沙，但信息不对称问题依然极其严重：
 - 大量劣质公网机房冒充“企业物理专线”进行虚假宣传；
@@ -76,8 +76,8 @@ TrialPick 由具备多年数据中心运维与网络协议分析背景的技术�
 
 如果您在阅读评测时发现某家服务商的资费已发生变动，或者希望向实验室提供最新的网络节点测试样本，欢迎通过以下官方渠道与我们的工程师团队取得联系：
 
-- **官方网站**：`https://trialpick.blog`
-- **编辑部技术支持邮箱**：`contact@trialpick.blog`
+- **官方网站**：`https://trialpick.my`
+- **编辑部技术支持邮箱**：`contact@trialpick.my`
 - **实验室物理测试地址**：上海市浦东新区张江高科技园区网络工程测试节点
 
 ---

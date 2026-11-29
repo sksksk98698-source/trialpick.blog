@@ -2,7 +2,7 @@
 layout: doc
 title: 机场选购完全指南：从网络协议到线路类型全解析
 description: "TrialPick评测实验室倾力打造2026年机场选购完全指南。系统科普Shadowsocks、VLESS、Trojan底层协议差异，全面解析普通公网中转与IEPL/IPLC内网专线的传输物理特性，拆解商家超售套路与晚高峰网络拥堵成因，为您梳理出一条清晰严谨的科学选型路径，避免盲目跟风踩雷，科学选型不花冤枉钱。"
-keywords: 怎么选机场,机场选购指南,IEPL与直连区别,VLESS协议,节点选择,trialpick.blog
+keywords: 怎么选机场,机场选购指南,IEPL与直连区别,VLESS协议,节点选择,trialpick.my
 dataStatus: editorial
 author: linxiaofeng
 datePublished: 2026-09-02
@@ -13,7 +13,7 @@ lastUpdated: 2026-10-01
 
 <AffDisclaimer position="top" />
 
-> **评测站点**：[trialpick.blog](https://trialpick.blog) ｜ **所属专栏**：新手选购指南 ｜ **作者**：林晓峰（资深网络架构师，详见[作者资质说明](/about/authors)）  
+> **评测站点**：[trialpick.my](https://trialpick.my) ｜ **所属专栏**：新手选购指南 ｜ **作者**：林晓峰（资深网络架构师，详见[作者资质说明](/about/authors)）  
 > **数据采集口径**：基于电信/联通/移动三网物理机房测速 ｜ **方法论与测试环境**：详见[评测规范说明](/about/methodology)
 
 ---
@@ -74,8 +74,14 @@ timeline
    *识破黑产跑路盘、大额促销敛财套路，保障个人资金与账号安全。*
 4. **[自测网络与5大核心指标命令行实操教程](/trial/how-to-test)**  
    *动手实测真实的端到端延迟与晚高峰丢包抖动。*
-5. **[10元以内超高性价比机场横评](/cheap/under-10)**  
-   *学生党百元年支出极致精算。*
+5. **[10元以内便宜机场推荐与精算横评](/cheap/under-10)**  
+   *学生党百元年支出极致精算与低价专线对比。*
+6. **[Clash Verge Rev 智能分流规则与负载均衡配置指南](/guide/clash-verge-rules-optimization)**  
+   *精细化客户端分流配置，大幅降低无效流量消耗与晚高峰故障率。*
+7. **[亏本机场与月付5元低价机场实测指南](/cheap/five-yuan-airport-survival-guide)**  
+   *辨别一元亏本跑路盘，掌握 5 元档轻量科研与应急冷备姿势。*
+8. **[2026免费机场与免费机场代理实测真相](/trial/free-airport-proxy)**  
+   *拆解公益节点隐患与低成本安全过渡路径。*
 
 ---
 

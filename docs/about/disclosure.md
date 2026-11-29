@@ -2,7 +2,7 @@
 layout: doc
 title: 推广赞助披露与联盟营销透明度声明
 description: "TrialPick评测实验室依据FTC、Google与Bing2026最新规范公开的商业推广赞助与联盟营销披露声明。本站明确标注返利链接与推广合作范围，严格遵守客观中立测试准则与外链合规要求，商业合作绝不影响评测数据的真实性与缺陷曝光，确保广大读者享有完全透明的知情权与知悉权，坚持公正独立的办站初心。"
-keywords: 推广披露,联盟营销声明,Affiliate合规,FTC披露指南,推广链接说明,trialpick.blog
+keywords: 推广披露,联盟营销声明,Affiliate合规,FTC披露指南,推广链接说明,trialpick.my
 dataStatus: editorial
 author: linxiaofeng
 lastUpdated: 2026-10-01
@@ -12,14 +12,14 @@ lastUpdated: 2026-10-01
 
 <AffDisclaimer position="top" />
 
-> **站点域名**：[trialpick.blog](https://trialpick.blog) ｜ **适用规范**：Google 2026 Search Essentials、Bing Webmaster Guidelines、FTC 16 CFR Part 255  
+> **站点域名**：[trialpick.my](https://trialpick.my) ｜ **适用规范**：Google 2026 Search Essentials、Bing Webmaster Guidelines、FTC 16 CFR Part 255  
 > **更新发布日期**：2026年10月1日
 
 ---
 
 ## 导读：合规与透明是长期信任的基石
 
-**TrialPick**（[trialpick.blog](https://trialpick.blog)）深知读者的信任是实验室赖以生存的根基。在 2026 年更加规范的互联网生态中，我们坚决拥抱搜索引擎与国际监管机构对**联盟营销（Affiliate Marketing）与赞助内容**的最高透明度标准。
+**TrialPick**（[trialpick.my](https://trialpick.my)）深知读者的信任是实验室赖以生存的根基。在 2026 年更加规范的互联网生态中，我们坚决拥抱搜索引擎与国际监管机构对**联盟营销（Affiliate Marketing）与赞助内容**的最高透明度标准。
 
 本声明旨在向所有读者详尽解释本站的商业运作模式、佣金来源以及我们如何建立严格的“编辑独立性防火墙”。
 

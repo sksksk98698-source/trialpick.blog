@@ -14,5 +14,5 @@ Allow: /
 User-agent: yisouspider
 Allow: /
 
-Sitemap: https://trialpick.blog/sitemap.xml
-Sitemap: https://trialpick.blog/sitemap-index.xml
+Sitemap: https://trialpick.my/sitemap.xml
+Sitemap: https://trialpick.my/sitemap-index.xml

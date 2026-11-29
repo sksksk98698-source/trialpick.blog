@@ -2,23 +2,30 @@
 layout: doc
 title: 机场行业动态与历史评测变动存档
 description: "TrialPick评测实验室建立的机场行业动态与历史评测变动存档库。系统记录各大网络加速品牌成立时间、专线架构变迁、套餐资费调整历史及综合评级演进轨迹。通过长周期持续追踪与数据对比，帮用户深度洞察服务商长期运营稳定性与信誉沉淀，从历史演进规律中有效识别潜在跑路风险，切实保护消费者的合法资金权益与上网安全。"
-keywords: 机场历史榜单,机场行业动态,机场评测存档,光速云历史,trialpick.blog
+keywords: 机场历史榜单,机场行业动态,机场评测存档,光速云历史,trialpick.my
 dataStatus: editorial
 author: chenyu
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-29
 ---
 
 # 机场行业动态与历史评测变动存档
 
 <AffDisclaimer position="top" />
 
-> **站点域名**：[trialpick.blog](https://trialpick.blog) ｜ **记录维度**：历史版本归档、行业重大技术演进、品牌风险追踪
+> **站点域名**：[trialpick.my](https://trialpick.my) ｜ **记录维度**：历史版本归档、行业重大技术演进、品牌风险追踪
 
 ---
 
 ## 历史评测版本与重大更新记录
 
-在网络加速与跨境代理行业，商家的更迭速度极快。**TrialPick**（[trialpick.blog](https://trialpick.blog)）通过持续的版本归档机制，帮助读者了解商家的历史信誉资产：
+在网络加速与跨境代理行业，商家的更迭速度极快。**TrialPick**（[trialpick.my](https://trialpick.my)）通过持续的版本归档机制，帮助读者了解商家的历史信誉资产：
+
+### 【2026年11月】全站 42 家品牌库扩容与专题体系升级
+- **发布日期**：2026-11-29
+- **主要变动**：
+  - 将评测数据库从 28 家扩容至 **42 家主流品牌**，新增 [WgetCloud](/reviews/wgetcloud)、[白月光](/reviews/baiyueguang)、[FlyingBird](/reviews/flyingbird)、[龙猫云](/reviews/longmaoyun)、[肥猫云](/reviews/fatcat) 等特色专线与高阶品牌实测，完整索引见[42家机场测评总库](/reviews/)；
+  - 针对高频搜索需求补充[免费机场与免费机场代理实测真相](/trial/free-airport-proxy)，并升级[亏本机场与月付5元低价机场实测指南](/cheap/five-yuan-airport-survival-guide)；
+  - 更新[机场推荐2026实测排行榜](/rankings/trial-cheap-2026-10)的晚高峰测速与解锁凭证。
 
 ### 【2026年10月】第四季度正式版发布
 - **发布日期**：2026-10-01
@@ -53,8 +60,14 @@ lastUpdated: 2026-10-01
 
 ---
 
+## 关联专题直达
+
+- [机场推荐2026综合实测排行榜](/rankings/trial-cheap-2026-10) ｜ [排行榜场景分类总览](/rankings/)
+- [便宜机场成本拆解与低价横评](/cheap/) ｜ [2026免费试用机场推荐清单](/trial/)
+- [机场跑路九大征兆预警](/guide/risk-warning) ｜ [TrialPick 评测方法论](/about/methodology)
+
 <ConversionBanner customTitle="选择经受过 6 年时间检验的服务【光速云】" />
 
-<AuthorCard authorId="chenyu" lastUpdated="2026-10-01" />
+<AuthorCard authorId="chenyu" lastUpdated="2026-11-29" />
 
 <AffDisclaimer position="bottom" />

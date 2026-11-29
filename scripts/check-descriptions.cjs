@@ -1,7 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const csvPath = 'C:/Users/Pro User/Downloads/trialpick.blog_FailingUrls_11_14_2026.csv';
+const csvPath = 'C:/Users/Pro User/Downloads/trialpick.my_FailingUrls_11_14_2026.csv';
 const csv = fs.readFileSync(csvPath, 'utf8');
 const urls = csv.split(/\r?\n/).map(l => l.trim().replace(/^"|"$/g, '')).filter(l => l && l !== 'URL');
 
@@ -9,7 +9,7 @@ console.log('=== Checking 39 URLs from Bing FailingUrls CSV in dist HTML files =
 
 let passCount = 0;
 for (const u of urls) {
-  let rel = u.replace('https://trialpick.blog', '');
+  let rel = u.replace('https://trialpick.my', '');
   if (rel === '' || rel === '/') rel = '/index.html';
   else if (rel.endsWith('/')) rel += 'index.html';
   else rel += '.html';

@@ -2,7 +2,7 @@
 layout: doc
 title: 服务条款与法律免责声明 (Terms of Service)
 description: "TrialPick评测实验室官方服务条款与法律免责声明。明确界定本站作为独立第三方网络技术与学术交流媒体的定位，重申严禁利用网络技术从事违法活动，本站坚决不提供任何非法节点分发与代理搭建服务。全面阐明用户守法责任、知识产权归属及免责范围，保障平台合规与稳健长效运营，促进行业健康发展，维护良好网络生态。"
-keywords: 服务条款,Terms of Service,免责声明,版权声明,合规政策,trialpick.blog
+keywords: 服务条款,Terms of Service,免责声明,版权声明,合规政策,trialpick.my
 dataStatus: editorial
 author: linxiaofeng
 lastUpdated: 2026-10-01
@@ -12,13 +12,13 @@ lastUpdated: 2026-10-01
 
 <AffDisclaimer position="top" />
 
-> **站点域名**：[trialpick.blog](https://trialpick.blog) ｜ **生效日期**：2026年10月1日 ｜ **版本**：v2026.1
+> **站点域名**：[trialpick.my](https://trialpick.my) ｜ **生效日期**：2026年10月1日 ｜ **版本**：v2026.1
 
 ---
 
 ## 导读：访问与使用协议
 
-欢迎访问 **TrialPick**（[trialpick.blog](https://trialpick.blog)）。在您浏览、查阅或使用本网站提供的任何信息、评测、数据或链接之前，请务必仔细阅读本《服务条款与法律免责声明》（以下简称“本条款”）。一旦您继续访问或使用本站，即表示您已完全理解、接受并同意受本条款所有内容的约束。
+欢迎访问 **TrialPick**（[trialpick.my](https://trialpick.my)）。在您浏览、查阅或使用本网站提供的任何信息、评测、数据或链接之前，请务必仔细阅读本《服务条款与法律免责声明》（以下简称“本条款”）。一旦您继续访问或使用本站，即表示您已完全理解、接受并同意受本条款所有内容的约束。
 
 ---
 
@@ -57,10 +57,10 @@ lastUpdated: 2026-10-01
 ## 四、原创知识产权与版权声明
 
 1. **原创内容保护**：
-   - TrialPick（`trialpick.blog`）站内发布的所有原创文字评测、方法论架构、图表设计、徽标 Logo 及评测组件源码，其知识产权均归 TrialPick 评测实验室所有；
+   - TrialPick（`trialpick.my`）站内发布的所有原创文字评测、方法论架构、图表设计、徽标 Logo 及评测组件源码，其知识产权均归 TrialPick 评测实验室所有；
 2. **严禁未经授权的恶意抄袭**：
    - 未经本站书面许可，任何个人或商业机构严禁通过爬虫、镜像抓取、AI 洗稿等手段整站剽窃本站内容；
-   - 如需非商业性合理引用，必须明确注明出处为 **TrialPick（trialpick.blog）** 并保留指向原评测页面的有效超链接。
+   - 如需非商业性合理引用，必须明确注明出处为 **TrialPick（trialpick.my）** 并保留指向原评测页面的有效超链接。
 
 ---
 
@@ -68,8 +68,8 @@ lastUpdated: 2026-10-01
 
 TrialPick 保留根据业务发展与政策监管要求适时修订本条款的权利。修订后的条款一经发布即自动生效。若您对本条款有任何异议，请立即停止访问本网站。
 
-- **官方服务邮箱**：`terms@trialpick.blog`
-- **官方主页**：[https://trialpick.blog](https://trialpick.blog)
+- **官方服务邮箱**：`terms@trialpick.my`
+- **官方主页**：[https://trialpick.my](https://trialpick.my)
 
 ---
 

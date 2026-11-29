@@ -49,9 +49,12 @@
       <a :href="'/reviews/' + brand.slug" class="cta-btn-secondary">
         查看完整深度评测
       </a>
-      <a :href="brand.referralUrl" target="_blank" rel="nofollow sponsored noopener" class="cta-btn-primary">
+      <a v-if="brand.referralUrl" :href="brand.referralUrl" target="_blank" rel="nofollow sponsored noopener" class="cta-btn-primary">
         直达官网注册 <span class="aff-hint">(含推广链接)</span>
       </a>
+      <span v-else class="cta-btn-secondary" style="opacity: 0.72; cursor: default;">
+        官网入口待核实
+      </span>
     </div>
   </div>
 </template>
